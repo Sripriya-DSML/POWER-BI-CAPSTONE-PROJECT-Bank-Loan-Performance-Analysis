@@ -1,0 +1,2 @@
+# POWER-BI-CAPSTONE-PROJECT-Bank-Loan-Performance-Analysis
+Bank_Loan_Performance_Analysis Analyzed loan and borrower data using Excel, Power Query, and DAX to clean, transform, and model data. Built interactive dashboards and reports to visualize loan performance, identify high-risk borrowers, and support data-driven lending decisions.  Tools: Excel (Power Query, PivotTables, DAX, Charts), Power BI
